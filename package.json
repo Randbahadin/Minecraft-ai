@@ -1,0 +1,12 @@
+{
+  "name": "randa-ai-bot",
+  "version": "1.0.0",
+  "main": "bot.js",
+  "dependencies": {
+    "mineflayer": "^4.20.0",
+    "@google/generative-ai": "^0.1.0"
+  },
+  "scripts": {
+    "start": "node bot.js"
+  }
+}
